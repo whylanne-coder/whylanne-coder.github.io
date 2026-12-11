@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="A drawn blue teapot and a green teacup on a stand, with pink and yellow flowers on each side">
+  <defs>
+    <g id="leaf"><ellipse rx="26" ry="11" fill="#9fce8a" stroke="#1b3358" stroke-width="5"/></g>
+    <g id="flower-pink">
+      <g fill="#f4a6b8" stroke="#1b3358" stroke-width="5">
+        <circle cx="0" cy="-30" r="20"/><circle cx="28" cy="-9" r="20"/><circle cx="18" cy="25" r="20"/><circle cx="-18" cy="25" r="20"/><circle cx="-28" cy="-9" r="20"/>
+      </g>
+      <circle r="13" fill="#f7d76a" stroke="#1b3358" stroke-width="5"/>
+    </g>
+    <g id="flower-yellow">
+      <g fill="#f7d76a" stroke="#1b3358" stroke-width="5">
+        <circle cx="0" cy="-26" r="17"/><circle cx="25" cy="-8" r="17"/><circle cx="15" cy="22" r="17"/><circle cx="-15" cy="22" r="17"/><circle cx="-25" cy="-8" r="17"/>
+      </g>
+      <circle r="11" fill="#f0a35e" stroke="#1b3358" stroke-width="5"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="1000" height="420" fill="#fbf6ea"/>
+
+  <!-- left flowers -->
+  <path d="M150 400 C150 340 140 290 150 230" fill="none" stroke="#3f7a3a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M150 350 C120 330 100 310 90 285" fill="none" stroke="#3f7a3a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M148 320 C180 300 200 280 212 255" fill="none" stroke="#3f7a3a" stroke-width="7" stroke-linecap="round"/>
+  <use href="#leaf" transform="translate(112 365) rotate(-35)"/>
+  <use href="#leaf" transform="translate(190 372) rotate(35)"/>
+  <use href="#flower-yellow" transform="translate(88 278) scale(0.95)"/>
+  <use href="#flower-yellow" transform="translate(214 246) scale(0.85)"/>
+  <use href="#flower-pink" transform="translate(150 196)"/>
+
+  <!-- right flowers -->
+  <path d="M850 400 C850 340 860 290 850 230" fill="none" stroke="#3f7a3a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M850 350 C880 330 900 310 910 285" fill="none" stroke="#3f7a3a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M852 320 C820 300 800 280 788 255" fill="none" stroke="#3f7a3a" stroke-width="7" stroke-linecap="round"/>
+  <use href="#leaf" transform="translate(888 365) rotate(35)"/>
+  <use href="#leaf" transform="translate(810 372) rotate(-35)"/>
+  <use href="#flower-yellow" transform="translate(912 278) scale(0.95)"/>
+  <use href="#flower-yellow" transform="translate(786 246) scale(0.85)"/>
+  <use href="#flower-pink" transform="translate(850 196)"/>
+
+  <!-- stand top -->
+  <ellipse cx="500" cy="322" rx="215" ry="44" fill="#f4b68a" stroke="#1b3358" stroke-width="6"/>
+  <!-- stand stem and foot -->
+  <path d="M468 362 C470 380 460 392 440 402 L560 402 C540 392 530 380 532 362 Z" fill="#f7d76a" stroke="#1b3358" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="500" cy="402" rx="64" ry="12" fill="#f7d76a" stroke="#1b3358" stroke-width="6"/>
+  <!-- stand edge -->
+  <path d="M285 322 C285 350 380 366 500 366 C620 366 715 350 715 322 L715 336 C715 364 620 380 500 380 C380 380 285 364 285 336 Z" fill="#d8b6e6" stroke="#1b3358" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- teapot spout -->
+  <path d="M372 118 C340 112 322 128 314 150 C300 186 308 214 336 236 L372 214 C356 198 352 178 362 160 C368 148 378 140 392 138 Z" fill="#f6cdb3" stroke="#1b3358" stroke-width="6" stroke-linejoin="round"/>
+  <!-- teapot handle -->
+  <path d="M636 128 C700 100 724 160 700 214 C686 244 660 252 640 246" fill="none" stroke="#1b3358" stroke-width="30" stroke-linecap="round"/>
+  <path d="M636 128 C700 100 724 160 700 214 C686 244 660 252 640 246" fill="none" stroke="#f6cdb3" stroke-width="17" stroke-linecap="round"/>
+  <!-- teapot body -->
+  <path d="M372 150 C336 210 344 268 420 290 C470 304 540 304 586 288 C654 264 660 206 624 150 Z" fill="#9cc3e6" stroke="#1b3358" stroke-width="6" stroke-linejoin="round"/>
+  <!-- base ring -->
+  <ellipse cx="503" cy="290" rx="92" ry="14" fill="#d8b6e6" stroke="#1b3358" stroke-width="6"/>
+  <!-- lid -->
+  <ellipse cx="500" cy="122" rx="108" ry="30" fill="#9cc3e6" stroke="#1b3358" stroke-width="6"/>
+  <path d="M470 82 C470 70 530 70 530 82 C530 92 524 98 524 106 L476 106 C476 98 470 92 470 82 Z" fill="#9cc3e6" stroke="#1b3358" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- saucer -->
+  <ellipse cx="600" cy="306" rx="86" ry="18" fill="#a9dcd2" stroke="#1b3358" stroke-width="6"/>
+  <ellipse cx="600" cy="304" rx="40" ry="8" fill="none" stroke="#1b3358" stroke-width="5"/>
+  <!-- cup handle -->
+  <path d="M652 236 C700 226 704 282 652 284" fill="none" stroke="#1b3358" stroke-width="22" stroke-linecap="round"/>
+  <path d="M652 236 C700 226 704 282 652 284" fill="none" stroke="#f6cdb3" stroke-width="10" stroke-linecap="round"/>
+  <!-- cup -->
+  <path d="M538 222 L662 222 C662 272 640 302 600 302 C560 302 538 272 538 222 Z" fill="#aed58f" stroke="#1b3358" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="600" cy="222" rx="62" ry="13" fill="#c3e2a8" stroke="#1b3358" stroke-width="6"/>
+</svg>

@@ -1,0 +1,344 @@
+/* Senior Memory Lane - site styles
+   Base text is 22px. Colors are high contrast (dark navy on cream/white). */
+
+:root {
+  --navy: #1b3358;
+  --navy-dark: #122441;
+  --cream: #fbf6ea;
+  --cream-dark: #f1e7cf;
+  --gold: #c8901a;
+  --ink: #1a1a1a;
+  --link: #0b3f8a;
+  --link-hover: #7a1f00;
+  --edit-bg: #fff3b0;
+  --edit-border: #8a5a00;
+  --white: #ffffff;
+  --line: #c9bfa6;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 22px; }
+
+body {
+  margin: 0;
+  font-family: "Atkinson Hyperlegible", Verdana, "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--white);
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--navy);
+  line-height: 1.25;
+  margin-top: 1.6em;
+  margin-bottom: 0.5em;
+}
+h1 { font-size: 2.2rem; margin-top: 0; }
+h2 { font-size: 1.7rem; }
+h3 { font-size: 1.3rem; }
+
+p, li { max-width: 40em; }
+
+a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+a:hover, a:focus { color: var(--link-hover); text-decoration-thickness: 3px; }
+a:focus-visible, button:focus-visible {
+  outline: 4px solid #e0a100;
+  outline-offset: 3px;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--gold);
+  color: #000;
+  padding: 0.6em 1em;
+  font-weight: bold;
+  z-index: 100;
+}
+.skip-link:focus { left: 0; }
+
+/* Draft banner */
+.draft-banner {
+  background: var(--edit-bg);
+  color: #3a2600;
+  border-bottom: 3px solid var(--edit-border);
+  padding: 0.5em 1em;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Header and menu */
+.site-header { background: var(--navy); color: var(--white); }
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1em 1em 0.4em;
+}
+.site-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 1px;
+  display: inline-block;
+  padding: 0.1em 0;
+}
+.site-title span { color: #f0c35a; }
+.tagline { margin: 0 0 0.6em; color: #f3ead2; font-size: 1rem; }
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0.6em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+}
+.site-nav a {
+  display: block;
+  color: var(--white);
+  background: var(--navy-dark);
+  text-decoration: none;
+  padding: 0.6em 1em;
+  min-height: 52px;
+  border-radius: 8px;
+  border: 2px solid #6f86ad;
+  font-weight: bold;
+}
+.site-nav a:hover, .site-nav a:focus { background: #2c4d80; color: var(--white); }
+.edit-me { white-space: normal; }
+.site-nav a[aria-current="page"] {
+  background: #f0c35a;
+  color: #1a1a1a;
+  border-color: #f0c35a;
+}
+
+/* Main layout */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.4em 1em 2.5em;
+}
+
+/* Hero */
+.hero {
+  background: var(--cream);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 1.4em;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 1.4em;
+  align-items: center;
+}
+.hero h1 { margin-top: 0; }
+.hero img { border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,0.2); margin: 0 auto; max-width: min(320px, 100%); }
+.lead { font-size: 1.15rem; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--white) !important;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.7em 1.3em;
+  min-height: 56px;
+  border-radius: 10px;
+  border: 3px solid var(--navy-dark);
+  margin: 0.3em 0.5em 0.3em 0;
+  line-height: 1.4;
+}
+.btn:hover, .btn:focus { background: var(--navy-dark); text-decoration: underline; }
+.btn-outline {
+  background: var(--white);
+  color: var(--navy) !important;
+  border-color: var(--navy);
+}
+.btn-outline:hover, .btn-outline:focus { background: var(--cream); }
+.btn-disabled {
+  background: #e6e6e6;
+  color: #333 !important;
+  border: 3px dashed #555;
+  cursor: default;
+}
+
+/* Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.2em;
+  margin: 1em 0 1.5em;
+}
+.card {
+  background: var(--cream);
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  padding: 1.1em;
+  display: flex;
+  flex-direction: column;
+}
+.card h2, .card h3 { margin-top: 0; }
+.card p { margin-top: 0; }
+.card .more { margin-top: auto; font-weight: bold; }
+.card img { border: 2px solid var(--line); border-radius: 6px; background: #fff; margin-bottom: 0.8em; }
+
+.icon {
+  font-size: 2.2rem;
+  line-height: 1;
+  margin-bottom: 0.3em;
+}
+
+/* Edit-me marker */
+.edit-me {
+  background: var(--edit-bg);
+  color: #3a2600;
+  border: 2px dashed var(--edit-border);
+  border-radius: 6px;
+  padding: 0.05em 0.4em;
+  font-weight: bold;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 0.9em;
+}
+.edit-box {
+  background: var(--edit-bg);
+  border: 3px dashed var(--edit-border);
+  border-radius: 10px;
+  padding: 0.8em 1em;
+  margin: 1em 0;
+}
+.edit-box p:first-child { margin-top: 0; }
+.edit-box p:last-child { margin-bottom: 0; }
+
+/* Draft label on posts */
+.draft-label {
+  display: inline-block;
+  background: #fbe3e3;
+  color: #6b0f0f;
+  border: 2px solid #8a1f1f;
+  border-radius: 6px;
+  padding: 0.2em 0.7em;
+  font-weight: bold;
+  margin-bottom: 0.6em;
+}
+
+/* Two-column book layout */
+.book {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 1.6em;
+  align-items: start;
+  background: var(--cream);
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  padding: 1.3em;
+  margin: 1.2em 0;
+}
+.book img { border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,0.2); }
+.cover-placeholder {
+  aspect-ratio: 8.5 / 11;
+  background: #e9eef6;
+  border: 3px dashed var(--navy);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1em;
+  color: var(--navy);
+  font-weight: bold;
+}
+
+ul.checklist { padding-left: 1.3em; }
+ul.checklist li { margin-bottom: 0.4em; }
+
+ol.steps li { margin-bottom: 0.6em; }
+
+.meta { color: #333; font-size: 0.95rem; }
+
+/* Footer */
+.site-footer {
+  background: var(--navy);
+  color: var(--white);
+  padding: 1.4em 1em;
+  margin-top: 2em;
+}
+.site-footer a { color: #ffe08a; }
+.footer-inner { max-width: 1100px; margin: 0 auto; }
+.site-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.8em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.4em;
+}
+.site-footer li a { display: inline-block; padding: 0.4em 0; min-height: 44px; }
+.small { font-size: 0.9rem; }
+
+/* Phone layout */
+@media (max-width: 760px) {
+  html { font-size: 21px; }
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.45rem; }
+  .hero, .book { grid-template-columns: minmax(0, 1fr); }
+  .hero > *, .book > * { min-width: 0; }
+  .site-nav ul { display: grid; grid-template-columns: 1fr 1fr; }
+  .site-nav a { width: 100%; text-align: center; }
+  .site-title { font-size: 1.7rem; }
+  .btn { display: block; text-align: center; margin-right: 0; }
+}
+
+@media print {
+  .draft-banner, .site-nav, .skip-link { display: none; }
+}
+
+/* About page header picture */
+.about-header {
+  margin: 0 auto 1.2em;
+  max-width: 900px;
+  text-align: center;
+}
+.about-header img {
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: var(--cream);
+}
+.about-header figcaption {
+  margin-top: 0.4em;
+  color: #5f5f5f;
+  font-size: 0.85rem;
+}
+.about-email { font-size: 1.1rem; font-weight: bold; }
+
+/* Plain note box (for example the safety note) */
+.note-box {
+  background: var(--cream);
+  border: 2px solid var(--line);
+  border-left: 8px solid var(--navy);
+  border-radius: 10px;
+  padding: 0.8em 1em;
+  margin: 1em 0;
+}
+.note-box p:first-child { margin-top: 0; }
+.note-box p:last-child { margin-bottom: 0; }
+
+/* "Coming soon" line on the books page */
+.coming-soon {
+  display: inline-block;
+  background: var(--cream);
+  border: 2px solid var(--navy);
+  border-radius: 8px;
+  padding: 0.4em 0.9em;
+  color: var(--navy);
+}
